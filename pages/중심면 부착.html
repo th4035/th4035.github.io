@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>CenterAttach</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            margin: 20px;
+            line-height: 1.6;
+        }
+
+        h2 {
+            font-size: 30px;
+            color: #FF2C55;
+            margin-bottom: 10px;
+        }
+
+        .subtitle-with-icon {
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+            margin-left: 0;
+            margin-bottom: 20px;
+        }
+
+            .subtitle-with-icon img {
+                width: 32px;
+                height: 32px;
+                display: block;
+                margin: 0;
+            }
+
+            .subtitle-with-icon p {
+                font-size: 18px;
+                color: #555;
+                margin: 0;
+                line-height: 1.5;
+            }
+
+        h3 {
+            font-size: 24px;
+            margin-top: 30px;
+            color: #333;
+            border-bottom: 1px solid #ddd;
+            padding-bottom: 5px;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        li {
+            font-size: 17px;
+            color: #444;
+            margin-bottom: 8px;
+        }
+
+        img.step-image {
+            width: 450px;
+            height: 450px;
+            object-fit: cover;
+            margin-right: 10px;
+            vertical-align: middle;
+            background-color: #f8f8f8;
+        }
+
+        .step-images {
+            margin-top: 10px;
+        }
+        .steps { counter-reset: step; list-style: none; padding: 0; }
+        .steps li { counter-increment: step; margin-bottom: 28px; }
+        .steps li::before { content: counter(step); display: inline-block; width: 28px; height: 28px;
+            line-height: 28px; margin-right: 10px; border-radius: 50%; background: #FF2C55; color: #fff;
+            text-align: center; font-size: 15px; font-weight: 600; }
+        .shots { display: flex; flex-wrap: wrap; gap: 12px; align-items: flex-start; margin: 10px 0 0 38px; }
+        .shots img { max-width: min(100%, 760px); max-height: 640px; height: auto;
+            border: 1px solid #ddd; border-radius: 8px; background: #f8f8f8; }
+    </style>
+</head>
+<body>
+    <h2>CenterAttach</h2>
+
+    <div class="subtitle-with-icon">
+        <img src="../images/CenterAttach.png" alt="아이콘">
+        <p><strong>CenterAttach :</strong> 객체의 면 중심을 다른 객체의 선택한 면 중심에 맞춰 복사본을 부착하는 기능입니다.</p>
+    </div>
+
+    <h3>Steps</h3>
+    <ul class="steps">
+        <li><span><strong>CenterAttach</strong> 명령을 실행합니다.</span>
+            <div class="shots">
+                <img src="../images2/CenterAttach01.png" alt="CenterAttach 1단계 화면">
+            </div></li>
+        <li><span>붙일 객체의 부착면을 선택합니다.</span>
+            <div class="shots">
+                <img src="../images2/CenterAttach02.png" alt="CenterAttach 2단계 화면">
+            </div></li>
+        <li><span>부착될 객체의 면을 선택하면 미리보기가 표시됩니다.</span>
+            <div class="shots">
+                <img src="../images2/CenterAttach03.png" alt="CenterAttach 3단계 화면">
+            </div></li>
+        <li><span>필요하면 <strong>Flip</strong>(안쪽↔바깥쪽), <strong>Rotate90</strong>(90도 회전)으로 방향을 맞추고 Enter로 붙입니다.</span>
+            <div class="shots">
+                <img src="../images2/CenterAttach04.png" alt="CenterAttach 4단계 화면">
+            </div></li>
+        <li><span>다른 면을 계속 선택해 반복하고, Enter를 눌러 종료합니다.</span>
+            <div class="shots">
+                <img src="../images2/CenterAttach05.png" alt="CenterAttach 5단계 화면">
+            </div></li>
+    </ul>
+
+    <h3>Note</h3>
+    <ul>
+        <li>원본은 그대로 두고 복사본이 만들어집니다.</li>
+        <li>원본이 그룹이면 그룹 전체가 복사됩니다.</li>
+        <li>미리보기에서 Esc를 누르면 그 면만 건너뜁니다.</li>
+    </ul>
+</body>
+</html>

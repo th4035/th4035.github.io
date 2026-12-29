@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>SocketAttach</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            margin: 20px;
+            line-height: 1.6;
+        }
+
+        h2 {
+            font-size: 30px;
+            color: #FF2C55;
+            margin-bottom: 10px;
+        }
+
+        .subtitle-with-icon {
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+            margin-left: 0;
+            margin-bottom: 20px;
+        }
+
+            .subtitle-with-icon img {
+                width: 32px;
+                height: 32px;
+                display: block;
+                margin: 0;
+            }
+
+            .subtitle-with-icon p {
+                font-size: 18px;
+                color: #555;
+                margin: 0;
+                line-height: 1.5;
+            }
+
+        h3 {
+            font-size: 24px;
+            margin-top: 30px;
+            color: #333;
+            border-bottom: 1px solid #ddd;
+            padding-bottom: 5px;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        li {
+            font-size: 17px;
+            color: #444;
+            margin-bottom: 8px;
+        }
+
+        img.step-image {
+            width: 450px;
+            height: 450px;
+            object-fit: cover;
+            margin-right: 10px;
+            vertical-align: middle;
+            background-color: #f8f8f8;
+        }
+
+        .step-images {
+            margin-top: 10px;
+        }
+        .steps { counter-reset: step; list-style: none; padding: 0; }
+        .steps li { counter-increment: step; margin-bottom: 28px; }
+        .steps li::before { content: counter(step); display: inline-block; width: 28px; height: 28px;
+            line-height: 28px; margin-right: 10px; border-radius: 50%; background: #FF2C55; color: #fff;
+            text-align: center; font-size: 15px; font-weight: 600; }
+        .shots { display: flex; flex-wrap: wrap; gap: 12px; align-items: flex-start; margin: 10px 0 0 38px; }
+        .shots img { max-width: min(100%, 760px); max-height: 640px; height: auto;
+            border: 1px solid #ddd; border-radius: 8px; background: #f8f8f8; }
+    </style>
+</head>
+<body>
+    <h2>SocketAttach</h2>
+
+    <div class="subtitle-with-icon">
+        <img src="../images/SocketAttach.png" alt="아이콘">
+        <p><strong>SocketAttach :</strong> 커브나 파이프의 끝 또는 중간에 로프 소켓을 붙이는 기능입니다.</p>
+    </div>
+
+    <h3>Steps</h3>
+    <ul class="steps">
+        <li><span><strong>SocketAttach</strong> 명령을 실행하고 커브나 파이프를 선택합니다. (먼저 선택해 두고 실행해도 됩니다)</span>
+            <div class="shots">
+                <img src="../images2/SocketAttach01.png" alt="SocketAttach 1단계 화면">
+            </div></li>
+        <li><span>붙일 곳을 고릅니다: 양쪽 / 시작쪽만 / 끝쪽만 / 끝을 눌러서 고르기 / 중간을 나눠 붙이기.</span>
+            <div class="shots">
+                <img src="../images2/SocketAttach02.png" alt="SocketAttach 2단계 화면">
+            </div></li>
+        <li><span>소켓 종류를 고릅니다: 수+암 / 수소켓만 / 암소켓만 / T.</span>
+            <div class="shots">
+                <img src="../images2/SocketAttach03.png" alt="SocketAttach 3단계 화면">
+            </div></li>
+        <li><span>필요하면 돌리기(±90°), 꺾기(±80°)로 각도를 조정합니다. 전체 또는 소켓 하나만 적용할 수 있습니다.</span>
+            <div class="shots">
+                <img src="../images2/SocketAttach04.png" alt="SocketAttach 4단계 화면">
+                <img src="../images2/SocketAttach05.png" alt="SocketAttach 4단계 화면">
+            </div></li>
+        <li><span>소켓 자리(틀에 맞춤 / 소켓 바깥 끝 / 핀 중심)를 확인하고 적용합니다.</span>
+            <div class="shots">
+                <img src="../images2/SocketAttach06.png" alt="SocketAttach 5단계 화면">
+                <img src="../images2/SocketAttach07.png" alt="SocketAttach 5단계 화면">
+            </div></li>
+    </ul>
+
+    <h3>Note</h3>
+    <ul>
+        <li>파이프는 소켓 길이만큼 잘리고, 커브는 그대로 유지됩니다.</li>
+        <li>파이프의 시작은 위쪽 끝(수평이면 왼쪽)입니다.</li>
+        <li>실행 취소 한 번이면 원래대로 돌아갑니다.</li>
+    </ul>
+</body>
+</html>

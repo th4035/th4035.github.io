@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>BallConnector</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            margin: 20px;
+            line-height: 1.6;
+        }
+
+        h2 {
+            font-size: 30px;
+            color: #FF2C55;
+            margin-bottom: 10px;
+        }
+
+        .subtitle-with-icon {
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+            margin-left: 0;
+            margin-bottom: 20px;
+        }
+
+            .subtitle-with-icon img {
+                width: 32px;
+                height: 32px;
+                display: block;
+                margin: 0;
+            }
+
+            .subtitle-with-icon p {
+                font-size: 18px;
+                color: #555;
+                margin: 0;
+                line-height: 1.5;
+            }
+
+        h3 {
+            font-size: 24px;
+            margin-top: 30px;
+            color: #333;
+            border-bottom: 1px solid #ddd;
+            padding-bottom: 5px;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        li {
+            font-size: 17px;
+            color: #444;
+            margin-bottom: 8px;
+        }
+
+        img.step-image {
+            width: 450px;
+            height: 450px;
+            object-fit: cover;
+            margin-right: 10px;
+            vertical-align: middle;
+            background-color: #f8f8f8;
+        }
+
+        .step-images {
+            margin-top: 10px;
+        }
+        .steps { counter-reset: step; list-style: none; padding: 0; }
+        .steps li { counter-increment: step; margin-bottom: 28px; }
+        .steps li::before { content: counter(step); display: inline-block; width: 28px; height: 28px;
+            line-height: 28px; margin-right: 10px; border-radius: 50%; background: #FF2C55; color: #fff;
+            text-align: center; font-size: 15px; font-weight: 600; }
+        .shots { display: flex; flex-wrap: wrap; gap: 12px; align-items: flex-start; margin: 10px 0 0 38px; }
+        .shots img { max-width: min(100%, 760px); max-height: 640px; height: auto;
+            border: 1px solid #ddd; border-radius: 8px; background: #f8f8f8; }
+    </style>
+</head>
+<body>
+    <h2>BallConnector</h2>
+
+    <div class="subtitle-with-icon">
+        <img src="../images/BallConnector.png" alt="아이콘">
+        <p><strong>BallConnector :</strong> 중심점과 커브를 지정해 Ø253 볼 커넥터와 구멍, 보스, 볼트를 생성하는 기능입니다.</p>
+    </div>
+
+    <h3>Steps (볼 하나)</h3>
+    <ul class="steps">
+        <li><span><strong>BallConnector</strong> 명령을 실행합니다.</span>
+            <div class="shots">
+                <img src="../images2/BallConnector01.png" alt="BallConnector 1단계 화면">
+            </div></li>
+        <li><span>중심점 → 볼 캡 구멍이 될 커브(없으면 Enter) → 50A 파이프 커브(Enter로 완료) 순서로 지정합니다.</span>
+            <div class="shots">
+                <img src="../images2/BallConnector02.png" alt="BallConnector 2단계 화면">
+            </div></li>
+        <li><span>다른 구멍(80A 파이프, 관통 Ø21/Ø13, 볼캡 볼트 구멍)은 창에서 해당 버튼을 누른 뒤 커브를 고릅니다.</span>
+            <div class="shots">
+                <img src="../images2/BallConnector03.png" alt="BallConnector 3단계 화면">
+            </div></li>
+        <li><span>파이프까지 만들려면 구멍 목록의 <strong>파이프</strong> 버튼 또는 <strong>파이프 같이 만들기</strong>를 켭니다.</span>
+            <div class="shots">
+                <img src="../images2/BallConnector04.png" alt="BallConnector 4단계 화면">
+            </div></li>
+        <li><span><strong>볼 만들기</strong>를 누릅니다.</span>
+            <div class="shots">
+                <img src="../images2/BallConnector05.png" alt="BallConnector 5단계 화면">
+            </div></li>
+    </ul>
+
+    <h3>Steps (여러 볼 한꺼번에)</h3>
+    <ul class="steps">
+        <li><span>창에서 <strong>여러 볼 만들기</strong>를 누릅니다.</span>
+            <div class="shots">
+                <img src="../images2/BallConnector06.png" alt="BallConnector 6단계 화면">
+            </div></li>
+        <li><span>50A 커브를 모두 고르고 Enter, 80A 커브를 고르고 Enter(없으면 그냥 Enter)를 누릅니다.</span></li>
+        <li><span>커브가 만나는 점마다 볼이 잡히면 볼캡 방향을 고르고 <strong>볼 N개 만들기</strong>를 누릅니다.</span>
+            <div class="shots">
+                <img src="../images2/BallConnector07.png" alt="BallConnector 8단계 화면">
+                <img src="../images2/BallConnector08.png" alt="BallConnector 8단계 화면">
+            </div></li>
+    </ul>
+
+    <h3>Note</h3>
+    <ul>
+        <li>커브를 수정하면 볼·구멍·파이프가 자동으로 따라옵니다. (<strong>커브 따라 맞추기</strong>로 끄기)</li>
+        <li>기존 Ø253 볼은 <strong>기존 볼 고치기</strong>로 수정합니다.</li>
+    </ul>
+</body>
+</html>

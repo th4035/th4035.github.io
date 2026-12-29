@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>SlideBuilder</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            margin: 20px;
+            line-height: 1.6;
+        }
+
+        h2 {
+            font-size: 30px;
+            color: #FF2C55;
+            margin-bottom: 10px;
+        }
+
+        .subtitle-with-icon {
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+            margin-left: 0;
+            margin-bottom: 20px;
+        }
+
+            .subtitle-with-icon img {
+                width: 32px;
+                height: 32px;
+                display: block;
+                margin: 0;
+            }
+
+            .subtitle-with-icon p {
+                font-size: 18px;
+                color: #555;
+                margin: 0;
+                line-height: 1.5;
+            }
+
+        h3 {
+            font-size: 24px;
+            margin-top: 30px;
+            color: #333;
+            border-bottom: 1px solid #ddd;
+            padding-bottom: 5px;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        li {
+            font-size: 17px;
+            color: #444;
+            margin-bottom: 8px;
+        }
+
+        img.step-image {
+            width: 450px;
+            height: 450px;
+            object-fit: cover;
+            margin-right: 10px;
+            vertical-align: middle;
+            background-color: #f8f8f8;
+        }
+
+        .step-images {
+            margin-top: 10px;
+        }
+        .steps { counter-reset: step; list-style: none; padding: 0; }
+        .steps li { counter-increment: step; margin-bottom: 28px; }
+        .steps li::before { content: counter(step); display: inline-block; width: 28px; height: 28px;
+            line-height: 28px; margin-right: 10px; border-radius: 50%; background: #FF2C55; color: #fff;
+            text-align: center; font-size: 15px; font-weight: 600; }
+        .shots { display: flex; flex-wrap: wrap; gap: 12px; align-items: flex-start; margin: 10px 0 0 38px; }
+        .shots img { max-width: min(100%, 760px); max-height: 640px; height: auto;
+            border: 1px solid #ddd; border-radius: 8px; background: #f8f8f8; }
+    </style>
+</head>
+<body>
+    <h2>SlideBuilder</h2>
+
+    <div class="subtitle-with-icon">
+        <img src="../images/SlideBuilder.png" alt="아이콘">
+        <p><strong>SlideBuilder :</strong> 원통 슬라이드 부품을 단계별로 조합해 슬라이드를 생성하는 기능입니다.</p>
+    </div>
+
+    <h3>Steps</h3>
+    <ul class="steps">
+        <li><span><strong>SlideBuilder</strong> 명령을 실행하면 슬라이드 빌더 창이 열립니다.</span>
+            <div class="shots">
+                <img src="../images2/SlideBuilder01.png" alt="SlideBuilder 1단계 화면">
+            </div></li>
+        <li><span>시작 위치가 원점이 아니면 시작 면의 <strong>선택…</strong> 버튼으로 면과 중심점을 지정합니다. 방향이 반대면 <strong>방향 반전</strong>을 켭니다.</span>
+            <div class="shots">
+                <img src="../images2/SlideBuilder02.png" alt="SlideBuilder 2단계 화면">
+            </div></li>
+        <li><span>단계를 추가하고 부품 분류(직선·곡선·출구·단관)와 부품, 회전 방향을 고릅니다.</span>
+            <div class="shots">
+                <img src="../images2/SlideBuilder03.png" alt="SlideBuilder 3단계 화면">
+            </div></li>
+        <li><span>필요하면 새들(다리 1개/2개), 서포트, 브레이스, 표지(한글/영문), 출구 기둥 서포트를 설정합니다.</span>
+            <div class="shots">
+                <img src="../images2/SlideBuilder04.png" alt="SlideBuilder 4단계 화면">
+            </div></li>
+        <li><span>뷰포트 미리보기를 확인하고 <strong>슬라이드 생성</strong>을 누릅니다.</span>
+            <div class="shots">
+                <img src="../images2/SlideBuilder05.png" alt="SlideBuilder 5단계 화면">
+                <img src="../images2/SlideBuilder06.png" alt="SlideBuilder 5단계 화면">
+            </div></li>
+    </ul>
+
+    <h3>Note</h3>
+    <ul>
+        <li>출구는 마지막 단계에만 붙일 수 있습니다.</li>
+        <li><strong>역설계</strong>로 이미 만들어진 슬라이드를 선택해 단계를 다시 불러올 수 있습니다.</li>
+        <li><strong>초기화</strong>는 단계와 시작 위치를 모두 지웁니다.</li>
+    </ul>
+</body>
+</html>

@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>RectangularPipe</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            margin: 20px;
+            line-height: 1.6;
+        }
+
+        h2 {
+            font-size: 30px;
+            color: #FF2C55;
+            margin-bottom: 10px;
+        }
+
+        .subtitle-with-icon {
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+            margin-left: 0;
+            margin-bottom: 20px;
+        }
+
+            .subtitle-with-icon img {
+                width: 32px;
+                height: 32px;
+                display: block;
+                margin: 0;
+            }
+
+            .subtitle-with-icon p {
+                font-size: 18px;
+                color: #555;
+                margin: 0;
+                line-height: 1.5;
+            }
+
+        h3 {
+            font-size: 24px;
+            margin-top: 30px;
+            color: #333;
+            border-bottom: 1px solid #ddd;
+            padding-bottom: 5px;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        li {
+            font-size: 17px;
+            color: #444;
+            margin-bottom: 8px;
+        }
+
+        img.step-image {
+            width: 450px;
+            height: 450px;
+            object-fit: cover;
+            margin-right: 10px;
+            vertical-align: middle;
+            background-color: #f8f8f8;
+        }
+
+        .step-images {
+            margin-top: 10px;
+        }
+        .steps { counter-reset: step; list-style: none; padding: 0; }
+        .steps li { counter-increment: step; margin-bottom: 28px; }
+        .steps li::before { content: counter(step); display: inline-block; width: 28px; height: 28px;
+            line-height: 28px; margin-right: 10px; border-radius: 50%; background: #FF2C55; color: #fff;
+            text-align: center; font-size: 15px; font-weight: 600; }
+        .shots { display: flex; flex-wrap: wrap; gap: 12px; align-items: flex-start; margin: 10px 0 0 38px; }
+        .shots img { max-width: min(100%, 760px); max-height: 640px; height: auto;
+            border: 1px solid #ddd; border-radius: 8px; background: #f8f8f8; }
+    </style>
+</head>
+<body>
+    <h2>RectangularPipe</h2>
+
+    <div class="subtitle-with-icon">
+        <img src="../images/RectangularPipe.png" alt="아이콘">
+        <p><strong>RectangularPipe :</strong> 선택한 커브를 따라 사각 파이프(중공 각관)를 생성하는 기능입니다. H빔도 같은 창에서 만듭니다.</p>
+    </div>
+
+    <h3>Steps</h3>
+    <ul class="steps">
+        <li><span><strong>RectangularPipe</strong> 명령을 실행하고 커브를 선택합니다. (여러 개 가능)</span>
+            <div class="shots">
+                <img src="../images2/RectangularPipe01.png" alt="RectangularPipe 1단계 화면">
+            </div></li>
+        <li><span>설정 창에서 [각관] 또는 [H빔] 탭을 고릅니다.</span>
+            <div class="shots">
+                <img src="../images2/RectangularPipe02.png" alt="RectangularPipe 2단계 화면">
+            </div></li>
+        <li><span>규격을 선택하거나, 직접 입력으로 가로·세로·두께(H빔은 H·B·t1·t2·r)를 입력합니다. 치수는 항상 mm입니다.</span>
+            <div class="shots">
+                <img src="../images2/RectangularPipe03.png" alt="RectangularPipe 3단계 화면">
+            </div></li>
+        <li><span>회전각, 생성기준(중심/좌/우/상/하 등), 끝막기, 겹침처리를 설정합니다.</span>
+            <div class="shots">
+                <img src="../images2/RectangularPipe04.png" alt="RectangularPipe 4단계 화면">
+            </div></li>
+        <li><span>미리보기를 확인하고 [생성]을 누릅니다.</span>
+            <div class="shots">
+                <img src="../images2/RectangularPipe05.png" alt="RectangularPipe 5단계 화면">
+                <img src="../images2/RectangularPipe06.png" alt="RectangularPipe 5단계 화면">
+            </div></li>
+    </ul>
+
+    <h3>Note</h3>
+    <ul>
+        <li>두께를 0으로 하면 속이 찬 사각 바가 만들어집니다.</li>
+        <li>생성물은 <strong>각관_100x50x4.5T</strong> 같은 규격별 레이어에 들어가고, 치수·길이가 객체 속성(UserText)에 저장됩니다.</li>
+        <li>명령줄 방식이 필요하면 <strong>-RectangularPipe</strong>로 실행합니다.</li>
+    </ul>
+</body>
+</html>

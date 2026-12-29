@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>MGrass</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            margin: 20px;
+            line-height: 1.6;
+        }
+
+        h2 {
+            font-size: 30px;
+            color: #FF2C55;
+            margin-bottom: 10px;
+        }
+
+        .subtitle-with-icon {
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+            margin-left: 0;
+            margin-bottom: 20px;
+        }
+
+            .subtitle-with-icon img {
+                width: 32px;
+                height: 32px;
+                display: block;
+                margin: 0;
+            }
+
+            .subtitle-with-icon p {
+                font-size: 18px;
+                color: #555;
+                margin: 0;
+                line-height: 1.5;
+            }
+
+        h3 {
+            font-size: 24px;
+            margin-top: 30px;
+            color: #333;
+            border-bottom: 1px solid #ddd;
+            padding-bottom: 5px;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        li {
+            font-size: 17px;
+            color: #444;
+            margin-bottom: 8px;
+        }
+
+        img.step-image {
+            width: 450px;
+            height: 450px;
+            object-fit: cover;
+            margin-right: 10px;
+            vertical-align: middle;
+            background-color: #f8f8f8;
+        }
+
+        .step-images {
+            margin-top: 10px;
+        }
+        .steps { counter-reset: step; list-style: none; padding: 0; }
+        .steps li { counter-increment: step; margin-bottom: 28px; }
+        .steps li::before { content: counter(step); display: inline-block; width: 28px; height: 28px;
+            line-height: 28px; margin-right: 10px; border-radius: 50%; background: #FF2C55; color: #fff;
+            text-align: center; font-size: 15px; font-weight: 600; }
+        .shots { display: flex; flex-wrap: wrap; gap: 12px; align-items: flex-start; margin: 10px 0 0 38px; }
+        .shots img { max-width: min(100%, 760px); max-height: 640px; height: auto;
+            border: 1px solid #ddd; border-radius: 8px; background: #f8f8f8; }
+    </style>
+</head>
+<body>
+    <h2>MGrass</h2>
+
+    <div class="subtitle-with-icon">
+        <img src="../images/MGrass.png" alt="아이콘">
+        <p><strong>MGrass :</strong> 지정한 영역에 메쉬 잔디를 생성하는 기능입니다.</p>
+    </div>
+
+    <h3>Steps</h3>
+    <ul class="steps">
+        <li><span><strong>MGrass</strong> 명령을 실행합니다.</span></li>
+        <li><span>잔디를 생성할 영역 커브를 선택합니다.</span></li>
+        <li><span>잔디를 얹을 서피스·폴리서피스·메쉬를 선택합니다. 없으면 Enter로 건너뜁니다.</span>
+            <div class="shots">
+                <img src="../images2/MGrass01.png" alt="MGrass 3단계 화면">
+            </div></li>
+        <li><span>잔디길이, 잔디폭, 간격, 시드 값을 미리보기를 보며 조정합니다.</span>
+            <div class="shots">
+                <img src="../images2/MGrass02.png" alt="MGrass 4단계 화면">
+                <img src="../images2/MGrass03.png" alt="MGrass 4단계 화면">
+            </div></li>
+        <li><span>Enter를 눌러 생성합니다.</span>
+            <div class="shots">
+                <img src="../images2/MGrass04.png" alt="MGrass 5단계 화면">
+            </div></li>
+    </ul>
+
+    <h3>Note</h3>
+    <ul>
+        <li>간격을 좁게 하거나 영역이 넓으면 생성 시간이 길어지고 파일이 무거워집니다.</li>
+        <li>시드 값을 바꾸면 잔디의 흩어진 모양이 달라집니다.</li>
+    </ul>
+</body>
+</html>
