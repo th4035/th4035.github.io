@@ -68,6 +68,14 @@
         .step-images {
             margin-top: 10px;
         }
+        .steps { counter-reset: step; list-style: none; padding: 0; }
+        .steps li { counter-increment: step; margin-bottom: 28px; }
+        .steps li::before { content: counter(step); display: inline-block; width: 28px; height: 28px;
+            line-height: 28px; margin-right: 10px; border-radius: 50%; background: #FF2C55; color: #fff;
+            text-align: center; font-size: 15px; font-weight: 600; }
+        .shots { display: flex; flex-wrap: wrap; gap: 12px; align-items: flex-start; margin: 10px 0 0 38px; }
+        .shots img { max-width: min(100%, 760px); max-height: 640px; height: auto;
+            border: 1px solid #ddd; border-radius: 8px; background: #f8f8f8; }
     </style>
 </head>
 <body>
@@ -79,12 +87,28 @@
     </div>
 
     <h3>Steps</h3>
-    <ul>
-        <li><strong>SlideBuilder</strong> 명령을 실행하면 슬라이드 빌더 창이 열립니다.</li>
-        <li>시작 위치가 원점이 아니면 시작 면의 <strong>선택…</strong> 버튼으로 면과 중심점을 지정합니다. 방향이 반대면 <strong>방향 반전</strong>을 켭니다.</li>
-        <li>단계를 추가하고 부품 분류(직선·곡선·출구·단관)와 부품, 회전 방향을 고릅니다.</li>
-        <li>필요하면 새들(다리 1개/2개), 서포트, 브레이스, 표지(한글/영문), 출구 기둥 서포트를 설정합니다.</li>
-        <li>뷰포트 미리보기를 확인하고 <strong>슬라이드 생성</strong>을 누릅니다.</li>
+    <ul class="steps">
+        <li><span><strong>SlideBuilder</strong> 명령을 실행하면 슬라이드 빌더 창이 열립니다.</span>
+            <div class="shots">
+                <img src="../images2/SlideBuilder01.png" alt="SlideBuilder 1단계 화면">
+            </div></li>
+        <li><span>시작 위치가 원점이 아니면 시작 면의 <strong>선택…</strong> 버튼으로 면과 중심점을 지정합니다. 방향이 반대면 <strong>방향 반전</strong>을 켭니다.</span>
+            <div class="shots">
+                <img src="../images2/SlideBuilder02.png" alt="SlideBuilder 2단계 화면">
+            </div></li>
+        <li><span>단계를 추가하고 부품 분류(직선·곡선·출구·단관)와 부품, 회전 방향을 고릅니다.</span>
+            <div class="shots">
+                <img src="../images2/SlideBuilder03.png" alt="SlideBuilder 3단계 화면">
+            </div></li>
+        <li><span>필요하면 새들(다리 1개/2개), 서포트, 브레이스, 표지(한글/영문), 출구 기둥 서포트를 설정합니다.</span>
+            <div class="shots">
+                <img src="../images2/SlideBuilder04.png" alt="SlideBuilder 4단계 화면">
+            </div></li>
+        <li><span>뷰포트 미리보기를 확인하고 <strong>슬라이드 생성</strong>을 누릅니다.</span>
+            <div class="shots">
+                <img src="../images2/SlideBuilder05.png" alt="SlideBuilder 5단계 화면">
+                <img src="../images2/SlideBuilder06.png" alt="SlideBuilder 5단계 화면">
+            </div></li>
     </ul>
 
     <h3>Note</h3>

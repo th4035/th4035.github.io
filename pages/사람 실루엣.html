@@ -68,6 +68,14 @@
         .step-images {
             margin-top: 10px;
         }
+        .steps { counter-reset: step; list-style: none; padding: 0; }
+        .steps li { counter-increment: step; margin-bottom: 28px; }
+        .steps li::before { content: counter(step); display: inline-block; width: 28px; height: 28px;
+            line-height: 28px; margin-right: 10px; border-radius: 50%; background: #FF2C55; color: #fff;
+            text-align: center; font-size: 15px; font-weight: 600; }
+        .shots { display: flex; flex-wrap: wrap; gap: 12px; align-items: flex-start; margin: 10px 0 0 38px; }
+        .shots img { max-width: min(100%, 760px); max-height: 640px; height: auto;
+            border: 1px solid #ddd; border-radius: 8px; background: #f8f8f8; }
     </style>
 </head>
 <body>
@@ -79,17 +87,27 @@
     </div>
 
     <h3>Steps (사람 세우기)</h3>
-    <ul>
-        <li><strong>SiteWalk</strong> 명령을 실행합니다.</li>
-        <li><strong>원하는 곳에 세우기</strong>를 고르고 사람(어른·아이·마네킹)을 선택합니다.</li>
-        <li>세울 곳을 클릭한 뒤 바라볼 쪽을 클릭합니다.</li>
-        <li>자세 창에서 자세를 고르고 관절을 조절한 뒤 모델에 넣습니다.</li>
+    <ul class="steps">
+        <li><span><strong>SiteWalk</strong> 명령을 실행합니다.</span></li>
+        <li><span><strong>원하는 곳에 세우기</strong>를 고르고 사람(어른·아이·마네킹)을 선택합니다.</span>
+            <div class="shots">
+                <img src="../images2/SiteWalk01.png" alt="SiteWalk 2단계 화면">
+            </div></li>
+        <li><span>세울 곳을 클릭한 뒤 바라볼 쪽을 클릭합니다.</span></li>
+        <li><span>자세 창에서 자세를 고르고 관절을 조절한 뒤 모델에 넣습니다.</span>
+            <div class="shots">
+                <img src="../images2/SiteWalk02.png" alt="SiteWalk 4단계 화면">
+                <img src="../images2/SiteWalk03.png" alt="SiteWalk 4단계 화면">
+            </div></li>
     </ul>
 
     <h3>Steps (걸어 다니기)</h3>
-    <ul>
-        <li><strong>직접 걸어 다니기</strong>를 고르고 시작할 바닥 지점을 클릭합니다. (Enter = 데모 마당)</li>
-        <li>WASD 이동, Shift 달리기, Space 점프, 오른쪽 끌기 시점, 휠 거리, V 1인칭, B 지금 자세 넣기, R 처음 자리, Esc 종료.</li>
+    <ul class="steps">
+        <li><span><strong>직접 걸어 다니기</strong>를 고르고 시작할 바닥 지점을 클릭합니다. (Enter = 데모 마당)</span></li>
+        <li><span>WASD 이동, Shift 달리기, Space 점프, 오른쪽 끌기 시점, 휠 거리, V 1인칭, B 지금 자세 넣기, R 처음 자리, Esc 종료.</span>
+            <div class="shots">
+                <img src="../images2/SiteWalk04.png" alt="SiteWalk 6단계 화면">
+            </div></li>
     </ul>
 
     <h3>Note</h3>

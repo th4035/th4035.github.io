@@ -68,6 +68,14 @@
         .step-images {
             margin-top: 10px;
         }
+        .steps { counter-reset: step; list-style: none; padding: 0; }
+        .steps li { counter-increment: step; margin-bottom: 28px; }
+        .steps li::before { content: counter(step); display: inline-block; width: 28px; height: 28px;
+            line-height: 28px; margin-right: 10px; border-radius: 50%; background: #FF2C55; color: #fff;
+            text-align: center; font-size: 15px; font-weight: 600; }
+        .shots { display: flex; flex-wrap: wrap; gap: 12px; align-items: flex-start; margin: 10px 0 0 38px; }
+        .shots img { max-width: min(100%, 760px); max-height: 640px; height: auto;
+            border: 1px solid #ddd; border-radius: 8px; background: #f8f8f8; }
     </style>
 </head>
 <body>
@@ -79,11 +87,23 @@
     </div>
 
     <h3>Steps</h3>
-    <ul>
-        <li><strong>Basegs</strong> 명령을 실행하면 베이스 목록 창이 열립니다.</li>
-        <li>그림을 고르거나 이름·크기·앙카로 검색합니다. (예: 125A, 넷점퍼, M16) 두 번 누르면 바로 넣기입니다.</li>
-        <li>필요하면 두께, 구멍 지름, 구멍 간격, 앙카 규격을 고칩니다. "앙카 없이"도 고를 수 있습니다.</li>
-        <li>넣을 위치를 클릭합니다. 클릭한 점이 판 밑면 중심이 됩니다.</li>
+    <ul class="steps">
+        <li><span><strong>Basegs</strong> 명령을 실행하면 베이스 목록 창이 열립니다.</span>
+            <div class="shots">
+                <img src="../images2/Basegs01.png" alt="Basegs 1단계 화면">
+            </div></li>
+        <li><span>그림을 고르거나 이름·크기·앙카로 검색합니다. (예: 125A, 넷점퍼, M16) 두 번 누르면 바로 넣기입니다.</span>
+            <div class="shots">
+                <img src="../images2/Basegs02.png" alt="Basegs 2단계 화면">
+            </div></li>
+        <li><span>필요하면 두께, 구멍 지름, 구멍 간격, 앙카 규격을 고칩니다. "앙카 없이"도 고를 수 있습니다.</span>
+            <div class="shots">
+                <img src="../images2/Basegs03.png" alt="Basegs 3단계 화면">
+            </div></li>
+        <li><span>넣을 위치를 클릭합니다. 클릭한 점이 판 밑면 중심이 됩니다.</span>
+            <div class="shots">
+                <img src="../images2/Basegs04.png" alt="Basegs 4단계 화면">
+            </div></li>
     </ul>
 
     <h3>Note</h3>

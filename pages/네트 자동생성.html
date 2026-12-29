@@ -68,6 +68,14 @@
         .step-images {
             margin-top: 10px;
         }
+        .steps { counter-reset: step; list-style: none; padding: 0; }
+        .steps li { counter-increment: step; margin-bottom: 28px; }
+        .steps li::before { content: counter(step); display: inline-block; width: 28px; height: 28px;
+            line-height: 28px; margin-right: 10px; border-radius: 50%; background: #FF2C55; color: #fff;
+            text-align: center; font-size: 15px; font-weight: 600; }
+        .shots { display: flex; flex-wrap: wrap; gap: 12px; align-items: flex-start; margin: 10px 0 0 38px; }
+        .shots img { max-width: min(100%, 760px); max-height: 640px; height: auto;
+            border: 1px solid #ddd; border-radius: 8px; background: #f8f8f8; }
     </style>
 </head>
 <body>
@@ -79,13 +87,31 @@
     </div>
 
     <h3>Steps (두 파이프 사이)</h3>
-    <ul>
-        <li><strong>NetBuilder</strong> 명령을 실행하면 네트 설계 창이 열립니다.</li>
-        <li>네트 형태를 고릅니다. (두 파이프 사이, 테두리 안, 부채꼴·원뿔, 피라미드 스페이스넷, 오르기 네트 등)</li>
-        <li>커브 1(기준)과 커브 2를 <strong>선택</strong> 버튼으로 지정합니다. 파이프 규격과 심 방향은 <strong>옵션</strong>에서 바꿉니다.</li>
-        <li>세로·가로 간격과 간격 방식(치수 간격·등간격·추천값)을 정합니다.</li>
-        <li>뷰포트 미리보기에서 빨간 칸(머리 끼임 위험)이 있는지 확인합니다.</li>
-        <li><strong>문서에 생성</strong>을 눌러 모델에 만듭니다.</li>
+    <ul class="steps">
+        <li><span><strong>NetBuilder</strong> 명령을 실행하면 네트 설계 창이 열립니다.</span>
+            <div class="shots">
+                <img src="../images2/NetBuilder01.png" alt="NetBuilder 1단계 화면">
+            </div></li>
+        <li><span>네트 형태를 고릅니다. (두 파이프 사이, 테두리 안, 부채꼴·원뿔, 피라미드 스페이스넷, 오르기 네트 등)</span>
+            <div class="shots">
+                <img src="../images2/NetBuilder02.png" alt="NetBuilder 2단계 화면">
+            </div></li>
+        <li><span>커브 1(기준)과 커브 2를 <strong>선택</strong> 버튼으로 지정합니다. 파이프 규격과 심 방향은 <strong>옵션</strong>에서 바꿉니다.</span>
+            <div class="shots">
+                <img src="../images2/NetBuilder03.png" alt="NetBuilder 3단계 화면">
+            </div></li>
+        <li><span>세로·가로 간격과 간격 방식(치수 간격·등간격·추천값)을 정합니다.</span>
+            <div class="shots">
+                <img src="../images2/NetBuilder04.png" alt="NetBuilder 4단계 화면">
+            </div></li>
+        <li><span>뷰포트 미리보기에서 빨간 칸(머리 끼임 위험)이 있는지 확인합니다.</span>
+            <div class="shots">
+                <img src="../images2/NetBuilder05.png" alt="NetBuilder 5단계 화면">
+            </div></li>
+        <li><span><strong>문서에 생성</strong>을 눌러 모델에 만듭니다.</span>
+            <div class="shots">
+                <img src="../images2/NetBuilder06.png" alt="NetBuilder 6단계 화면">
+            </div></li>
     </ul>
 
     <h3>Note</h3>
