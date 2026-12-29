@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>imagegsweb</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            margin: 20px;
+            line-height: 1.6;
+        }
+
+        h2 {
+            font-size: 30px;
+            color: #FF2C55;
+            margin-bottom: 10px;
+        }
+
+        .subtitle-with-icon {
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+            margin-left: 0;
+            margin-bottom: 20px;
+        }
+
+            .subtitle-with-icon img {
+                width: 32px;
+                height: 32px;
+                display: block;
+                margin: 0;
+            }
+
+            .subtitle-with-icon p {
+                font-size: 18px;
+                color: #555;
+                margin: 0;
+                line-height: 1.5;
+            }
+
+        h3 {
+            font-size: 24px;
+            margin-top: 30px;
+            color: #333;
+            border-bottom: 1px solid #ddd;
+            padding-bottom: 5px;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        li {
+            font-size: 17px;
+            color: #444;
+            margin-bottom: 8px;
+        }
+
+        img.step-image {
+            width: 450px;
+            height: 450px;
+            object-fit: cover;
+            margin-right: 10px;
+            vertical-align: middle;
+            background-color: #f8f8f8;
+        }
+
+        .step-images {
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+    <h2>imagegsweb</h2>
+
+    <div class="subtitle-with-icon">
+        <img src="../images/imagegsweb.png" alt="아이콘">
+        <p><strong>imagegsweb :</strong> 사진이나 그림의 모양을 Rhino에서 쓸 수 있는 커브로 변환하는 기능입니다.</p>
+    </div>
+
+    <h3>Steps</h3>
+    <ul>
+        <li><strong>imagegsweb</strong> 명령을 실행합니다.</li>
+        <li><strong>...</strong> 버튼으로 이미지 파일을 선택합니다.</li>
+        <li>추적 모드(픽셀/서브픽셀)를 고르고 임계값을 조정합니다. <strong>자동</strong>을 누르면 알맞은 값이 계산됩니다.</li>
+        <li>필요하면 최소 영역(노이즈 제거), 반전, 곡선 스무딩, 테두리 포함을 설정합니다.</li>
+        <li>미리보기를 확인하고 <strong>커브 생성</strong>을 누릅니다.</li>
+    </ul>
+
+    <h3>Note</h3>
+    <ul>
+        <li>생성된 커브는 <strong>Vectorize</strong> 레이어에 들어갑니다.</li>
+        <li>배경과 모양의 밝기 차이가 큰 이미지일수록 결과가 깨끗합니다.</li>
+    </ul>
+</body>
+</html>

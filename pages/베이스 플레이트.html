@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>Basegs</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            margin: 20px;
+            line-height: 1.6;
+        }
+
+        h2 {
+            font-size: 30px;
+            color: #FF2C55;
+            margin-bottom: 10px;
+        }
+
+        .subtitle-with-icon {
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+            margin-left: 0;
+            margin-bottom: 20px;
+        }
+
+            .subtitle-with-icon img {
+                width: 32px;
+                height: 32px;
+                display: block;
+                margin: 0;
+            }
+
+            .subtitle-with-icon p {
+                font-size: 18px;
+                color: #555;
+                margin: 0;
+                line-height: 1.5;
+            }
+
+        h3 {
+            font-size: 24px;
+            margin-top: 30px;
+            color: #333;
+            border-bottom: 1px solid #ddd;
+            padding-bottom: 5px;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        li {
+            font-size: 17px;
+            color: #444;
+            margin-bottom: 8px;
+        }
+
+        img.step-image {
+            width: 450px;
+            height: 450px;
+            object-fit: cover;
+            margin-right: 10px;
+            vertical-align: middle;
+            background-color: #f8f8f8;
+        }
+
+        .step-images {
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+    <h2>Basegs</h2>
+
+    <div class="subtitle-with-icon">
+        <img src="../images/Basegs.png" alt="아이콘">
+        <p><strong>Basegs :</strong> 기초 베이스 플레이트를 목록에서 골라 앙카와 함께 모델에 넣는 기능입니다.</p>
+    </div>
+
+    <h3>Steps</h3>
+    <ul>
+        <li><strong>Basegs</strong> 명령을 실행하면 베이스 목록 창이 열립니다.</li>
+        <li>그림을 고르거나 이름·크기·앙카로 검색합니다. (예: 125A, 넷점퍼, M16) 두 번 누르면 바로 넣기입니다.</li>
+        <li>필요하면 두께, 구멍 지름, 구멍 간격, 앙카 규격을 고칩니다. "앙카 없이"도 고를 수 있습니다.</li>
+        <li>넣을 위치를 클릭합니다. 클릭한 점이 판 밑면 중심이 됩니다.</li>
+    </ul>
+
+    <h3>Note</h3>
+    <ul>
+        <li>명령줄의 <strong>회전90</strong> 옵션으로 방향을 돌립니다.</li>
+        <li>"여러 개 이어서 놓기"를 켜면 Enter를 누를 때까지 계속 놓습니다.</li>
+        <li>구멍이 판 밖으로 나가거나 서로 겹치면 넣을 수 없습니다.</li>
+        <li>판·앙카는 블록으로 들어가고 레이어가 자동으로 만들어지므로 수량을 낱개로 셀 수 있습니다.</li>
+    </ul>
+</body>
+</html>

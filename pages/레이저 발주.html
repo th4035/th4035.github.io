@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>LaserOrder</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            margin: 20px;
+            line-height: 1.6;
+        }
+
+        h2 {
+            font-size: 30px;
+            color: #FF2C55;
+            margin-bottom: 10px;
+        }
+
+        .subtitle-with-icon {
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+            margin-left: 0;
+            margin-bottom: 20px;
+        }
+
+            .subtitle-with-icon img {
+                width: 32px;
+                height: 32px;
+                display: block;
+                margin: 0;
+            }
+
+            .subtitle-with-icon p {
+                font-size: 18px;
+                color: #555;
+                margin: 0;
+                line-height: 1.5;
+            }
+
+        h3 {
+            font-size: 24px;
+            margin-top: 30px;
+            color: #333;
+            border-bottom: 1px solid #ddd;
+            padding-bottom: 5px;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        li {
+            font-size: 17px;
+            color: #444;
+            margin-bottom: 8px;
+        }
+
+        img.step-image {
+            width: 450px;
+            height: 450px;
+            object-fit: cover;
+            margin-right: 10px;
+            vertical-align: middle;
+            background-color: #f8f8f8;
+        }
+
+        .step-images {
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+    <h2>LaserOrder</h2>
+
+    <div class="subtitle-with-icon">
+        <img src="../images/LaserOrder.png" alt="아이콘">
+        <p><strong>LaserOrder :</strong> 판재를 레이저 부품으로 등록하고 2D 발주도(DWG)와 물량표를 만드는 기능입니다.</p>
+    </div>
+
+    <h3>Steps</h3>
+    <ul>
+        <li><strong>LaserOrder</strong> 명령을 실행하면 레이저 발주 창이 열립니다.</li>
+        <li><strong>레이저 등록</strong>을 눌러 판재를 선택합니다. 형상별로 R1, R2 … 번호가 자동으로 붙습니다.</li>
+        <li>수량 옆 돋보기 버튼으로 모델 안의 같은 형상을 찾아 수량에 더합니다.</li>
+        <li>필요하면 세트 수량, 재질, 레이어·발주 정보를 설정합니다.</li>
+        <li><strong>2D 발주도 생성</strong>을 누르면 부품이 1:1로 펼쳐집니다. 절곡 부품은 절곡선과 방향이 함께 표시됩니다.</li>
+        <li><strong>DWG 저장</strong>으로 발주도를 DWG/DXF로 내보냅니다.</li>
+    </ul>
+
+    <h3>Note</h3>
+    <ul>
+        <li>파이프·봉·각재는 등록에서 제외됩니다.</li>
+        <li>좌우 대칭(거울상) 형상은 다른 부품 번호가 됩니다.</li>
+        <li>절곡 전개 길이는 K 계수와 R 값에 따라 달라지므로 업체 값을 확인한 뒤 발주하십시오.</li>
+        <li>물량표는 CSV로 저장할 수 있습니다.</li>
+    </ul>
+</body>
+</html>
