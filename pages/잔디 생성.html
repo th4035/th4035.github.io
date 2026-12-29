@@ -68,6 +68,14 @@
         .step-images {
             margin-top: 10px;
         }
+        .steps { counter-reset: step; list-style: none; padding: 0; }
+        .steps li { counter-increment: step; margin-bottom: 28px; }
+        .steps li::before { content: counter(step); display: inline-block; width: 28px; height: 28px;
+            line-height: 28px; margin-right: 10px; border-radius: 50%; background: #FF2C55; color: #fff;
+            text-align: center; font-size: 15px; font-weight: 600; }
+        .shots { display: flex; flex-wrap: wrap; gap: 12px; align-items: flex-start; margin: 10px 0 0 38px; }
+        .shots img { max-width: min(100%, 760px); max-height: 640px; height: auto;
+            border: 1px solid #ddd; border-radius: 8px; background: #f8f8f8; }
     </style>
 </head>
 <body>
@@ -79,12 +87,22 @@
     </div>
 
     <h3>Steps</h3>
-    <ul>
-        <li><strong>MGrass</strong> 명령을 실행합니다.</li>
-        <li>잔디를 생성할 영역 커브를 선택합니다.</li>
-        <li>잔디를 얹을 서피스·폴리서피스·메쉬를 선택합니다. 없으면 Enter로 건너뜁니다.</li>
-        <li>잔디길이, 잔디폭, 간격, 시드 값을 미리보기를 보며 조정합니다.</li>
-        <li>Enter를 눌러 생성합니다.</li>
+    <ul class="steps">
+        <li><span><strong>MGrass</strong> 명령을 실행합니다.</span></li>
+        <li><span>잔디를 생성할 영역 커브를 선택합니다.</span></li>
+        <li><span>잔디를 얹을 서피스·폴리서피스·메쉬를 선택합니다. 없으면 Enter로 건너뜁니다.</span>
+            <div class="shots">
+                <img src="../images2/MGrass01.png" alt="MGrass 3단계 화면">
+            </div></li>
+        <li><span>잔디길이, 잔디폭, 간격, 시드 값을 미리보기를 보며 조정합니다.</span>
+            <div class="shots">
+                <img src="../images2/MGrass02.png" alt="MGrass 4단계 화면">
+                <img src="../images2/MGrass03.png" alt="MGrass 4단계 화면">
+            </div></li>
+        <li><span>Enter를 눌러 생성합니다.</span>
+            <div class="shots">
+                <img src="../images2/MGrass04.png" alt="MGrass 5단계 화면">
+            </div></li>
     </ul>
 
     <h3>Note</h3>

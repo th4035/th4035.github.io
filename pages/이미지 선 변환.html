@@ -68,6 +68,14 @@
         .step-images {
             margin-top: 10px;
         }
+        .steps { counter-reset: step; list-style: none; padding: 0; }
+        .steps li { counter-increment: step; margin-bottom: 28px; }
+        .steps li::before { content: counter(step); display: inline-block; width: 28px; height: 28px;
+            line-height: 28px; margin-right: 10px; border-radius: 50%; background: #FF2C55; color: #fff;
+            text-align: center; font-size: 15px; font-weight: 600; }
+        .shots { display: flex; flex-wrap: wrap; gap: 12px; align-items: flex-start; margin: 10px 0 0 38px; }
+        .shots img { max-width: min(100%, 760px); max-height: 640px; height: auto;
+            border: 1px solid #ddd; border-radius: 8px; background: #f8f8f8; }
     </style>
 </head>
 <body>
@@ -79,12 +87,27 @@
     </div>
 
     <h3>Steps</h3>
-    <ul>
-        <li><strong>imagegsweb</strong> 명령을 실행합니다.</li>
-        <li><strong>...</strong> 버튼으로 이미지 파일을 선택합니다.</li>
-        <li>추적 모드(픽셀/서브픽셀)를 고르고 임계값을 조정합니다. <strong>자동</strong>을 누르면 알맞은 값이 계산됩니다.</li>
-        <li>필요하면 최소 영역(노이즈 제거), 반전, 곡선 스무딩, 테두리 포함을 설정합니다.</li>
-        <li>미리보기를 확인하고 <strong>커브 생성</strong>을 누릅니다.</li>
+    <ul class="steps">
+        <li><span><strong>imagegsweb</strong> 명령을 실행합니다.</span>
+            <div class="shots">
+                <img src="../images2/ImageTrace01.png" alt="ImageTrace 1단계 화면">
+            </div></li>
+        <li><span><strong>...</strong> 버튼으로 이미지 파일을 선택합니다.</span>
+            <div class="shots">
+                <img src="../images2/ImageTrace02.png" alt="ImageTrace 2단계 화면">
+            </div></li>
+        <li><span>추적 모드(픽셀/서브픽셀)를 고르고 임계값을 조정합니다. <strong>자동</strong>을 누르면 알맞은 값이 계산됩니다.</span>
+            <div class="shots">
+                <img src="../images2/ImageTrace03.png" alt="ImageTrace 3단계 화면">
+            </div></li>
+        <li><span>필요하면 최소 영역(노이즈 제거), 반전, 곡선 스무딩, 테두리 포함을 설정합니다.</span>
+            <div class="shots">
+                <img src="../images2/ImageTrace04.png" alt="ImageTrace 4단계 화면">
+            </div></li>
+        <li><span>미리보기를 확인하고 <strong>커브 생성</strong>을 누릅니다.</span>
+            <div class="shots">
+                <img src="../images2/ImageTrace05.png" alt="ImageTrace 5단계 화면">
+            </div></li>
     </ul>
 
     <h3>Note</h3>

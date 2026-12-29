@@ -68,6 +68,14 @@
         .step-images {
             margin-top: 10px;
         }
+        .steps { counter-reset: step; list-style: none; padding: 0; }
+        .steps li { counter-increment: step; margin-bottom: 28px; }
+        .steps li::before { content: counter(step); display: inline-block; width: 28px; height: 28px;
+            line-height: 28px; margin-right: 10px; border-radius: 50%; background: #FF2C55; color: #fff;
+            text-align: center; font-size: 15px; font-weight: 600; }
+        .shots { display: flex; flex-wrap: wrap; gap: 12px; align-items: flex-start; margin: 10px 0 0 38px; }
+        .shots img { max-width: min(100%, 760px); max-height: 640px; height: auto;
+            border: 1px solid #ddd; border-radius: 8px; background: #f8f8f8; }
     </style>
 </head>
 <body>
@@ -79,12 +87,27 @@
     </div>
 
     <h3>Steps</h3>
-    <ul>
-        <li><strong>CenterAttach</strong> 명령을 실행합니다.</li>
-        <li>붙일 객체의 부착면을 선택합니다.</li>
-        <li>부착될 객체의 면을 선택하면 미리보기가 표시됩니다.</li>
-        <li>필요하면 <strong>Flip</strong>(안쪽↔바깥쪽), <strong>Rotate90</strong>(90도 회전)으로 방향을 맞추고 Enter로 붙입니다.</li>
-        <li>다른 면을 계속 선택해 반복하고, Enter를 눌러 종료합니다.</li>
+    <ul class="steps">
+        <li><span><strong>CenterAttach</strong> 명령을 실행합니다.</span>
+            <div class="shots">
+                <img src="../images2/CenterAttach01.png" alt="CenterAttach 1단계 화면">
+            </div></li>
+        <li><span>붙일 객체의 부착면을 선택합니다.</span>
+            <div class="shots">
+                <img src="../images2/CenterAttach02.png" alt="CenterAttach 2단계 화면">
+            </div></li>
+        <li><span>부착될 객체의 면을 선택하면 미리보기가 표시됩니다.</span>
+            <div class="shots">
+                <img src="../images2/CenterAttach03.png" alt="CenterAttach 3단계 화면">
+            </div></li>
+        <li><span>필요하면 <strong>Flip</strong>(안쪽↔바깥쪽), <strong>Rotate90</strong>(90도 회전)으로 방향을 맞추고 Enter로 붙입니다.</span>
+            <div class="shots">
+                <img src="../images2/CenterAttach04.png" alt="CenterAttach 4단계 화면">
+            </div></li>
+        <li><span>다른 면을 계속 선택해 반복하고, Enter를 눌러 종료합니다.</span>
+            <div class="shots">
+                <img src="../images2/CenterAttach05.png" alt="CenterAttach 5단계 화면">
+            </div></li>
     </ul>
 
     <h3>Note</h3>
